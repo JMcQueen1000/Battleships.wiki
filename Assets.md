@@ -7,11 +7,11 @@
 - BGM
 
 ## Images:
-- Ship_1
-- Ship_2
-- Ship_3
-- Ship_4
-- Ship_5
+- Carrier
+- Battleship
+- Destroyer
+- Submarine
+- Patrol_Boat
 - Water
 - Impact
 - Destroyed_ship
