@@ -8,5 +8,6 @@
 ![Ships placed down on the board](http://www.papg.com/images/battleships1.gif)
 * Hits and Misses - hits are marked with a "X", and misses are marked with a "O"
 ![Hits and Misses on the game board](http://www.papg.com/images/battleships2.gif)
+* The game ends once all enemy or player ships have been sunk
 
 NOTE - Images sourced from "Pencil and Paper Games", and "Kidspot"
