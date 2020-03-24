@@ -1,6 +1,6 @@
-Assets
- 
-Audio Files:
+# ASSETS
+
+## Audio Files:
 - Hit_sound
 - Miss_Sound
 - Win
@@ -8,7 +8,7 @@ Audio Files:
 - Start
 - BGM
 
-Images:
+## Images:
 - Ship_1
 - Ship_2
 - Ship_3
