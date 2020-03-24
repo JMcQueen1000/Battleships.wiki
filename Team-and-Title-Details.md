@@ -11,7 +11,7 @@ Jonathon       (102576260)
 Writing Credits for this Wiki:
 
 Jayden: "Team and Title Details" and "Game Screens and Flow"
-Thomas: 
-Stuart:
-Thavindu:
-Jonathon: 
+Thomas: "Gameplay"
+Stuart: "User Interface"
+Thavindu: "Overview of Gameplay"
+Jonathon: "Assets"
