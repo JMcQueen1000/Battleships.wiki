@@ -15,4 +15,4 @@
 ## Game Over
 * When all of one of the players ships have been destroyed, the screen will say "Game Over" and who won until any key is pressed, then the initial screen will show up again
 
-Pictures sourced from "Kidspot" and "Pencil and Paper Games"
+NOTE - Pictures sourced from "Kidspot" and "Pencil and Paper Games"
