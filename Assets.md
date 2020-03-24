@@ -13,10 +13,10 @@
 - Submarine
 - Patrol_Boat
 - Water
+- Empty_Water
 - Impact
 - Destroyed_ship
 - GameBoard
 - EnemyBoard
 - AllyBoard
-- Empty_Water
 - Grid
