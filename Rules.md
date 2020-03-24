@@ -1,0 +1,1 @@
+1. Players must tell oppenent when a ship sinks
