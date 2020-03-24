@@ -13,6 +13,6 @@
 ![](http://www.papg.com/images/battleships2.gif)
 
 ## Game Over
-* When all the ships have been destroyed from one of the players, the screen will say "Game Over" and who won until any key is pressed, then the initial screen will show up again
+* When all of one of the players ships have been destroyed, the screen will say "Game Over" and who won until any key is pressed, then the initial screen will show up again
 
 Pictures sourced from "Kidspot" and "Pencil and Paper Games"
