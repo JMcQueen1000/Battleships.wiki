@@ -8,7 +8,3 @@
 # Rules
 - Players must announce when a ship has been hit
 - Can't move ships during the game
-- 
--
-
-#
