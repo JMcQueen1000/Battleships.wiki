@@ -3,3 +3,9 @@
 - Player.vb
 - ResultOfAttack.vb
 - SeaFrid.vb
+
+-DeploymentController.vb: Controls the players and what they do when the ships are being setup, this includes when choosing ships and where they are placed on the board, selecting ships. Deploying ships and changing the direction of the ships that are to be added.
+-DiscoveryController.vb: Controls the battle portion of the battleship game. When the user clicks the mouse that location will be attacked. This file also does all of the drawing in the attack portion.
+-EndingGameController.vb: Controls the game at the end of the game, includes drawing the end game screen and shows who won and who lost.
+-GameController.vb: GameController is correctly named as it controls the game, these includes managing user input and displaying the current frame of the game. Gets the player and AI to attack and checks the result of the attack, if that action results in a end game it switches to previous file.
+-GameLogic.vb: Open new window and loads in resources. Has the main game loop and frees all the resources once game has ended and closes all audio at end of the game.
