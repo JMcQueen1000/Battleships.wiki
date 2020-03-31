@@ -28,6 +28,7 @@ GameController.vb:
 - CurrentState(): Returns the current state of the game, indicating which screen is currently being used. Its value is the 
   current state. It returns the current state.
 - HumanPlayer(): Returns the human player. Its value is the human player. It returns the human player.
+
 GameLogic.vb: 
 - GameFont(ByVal font As String): Gets a Font Loaded in the Resources. Parameter "font" receives Name of Font. It returns 
   the Font Loaded with this Name.
