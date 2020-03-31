@@ -7,7 +7,7 @@ DeploymentController.vb:
 - DrawDeployment(): Draws the deployment screen showing the field and the ships that the player can deploy.
 - GetShipMouseIsOver(): Gets the ship that the mouse is currently over in the selection panel. It returns the selected 
   ship or none.
-DiscoveryController.vb:  
+DiscoveryController.vb:
 - DiscoveryController: The battle phase is handled by the DiscoveryController.
 - HandleDiscoveryInput(): Handles input during the discovery phase of the game. It escapes opens the game menu. Clicking 
   the mouse will attack a location.
