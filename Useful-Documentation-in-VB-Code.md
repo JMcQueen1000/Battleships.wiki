@@ -14,7 +14,7 @@ DiscoveryController.vb:
   the mouse will attack a location.
 - DoAttack(): Attack the location that the mouse is over.
 
-  EndingGameController.vb: 
+EndingGameController.vb: 
 - EndingGameController: The EndingGameController is responsible for managing the interactions at the end of a game.
 - DrawEndOfGame(): Draw the end of the game screen, shows the win/lose the state.
 - HandleEndOfGameInput(): Handle the input at the end of the game. Any interaction will result in it reading in the 
