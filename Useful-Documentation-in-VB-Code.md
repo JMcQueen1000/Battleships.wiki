@@ -7,16 +7,19 @@ DeploymentController.vb:
 - DrawDeployment(): Draws the deployment screen showing the field and the ships that the player can deploy.
 - GetShipMouseIsOver(): Gets the ship that the mouse is currently over in the selection panel. It returns the selected 
   ship or none.
+
 DiscoveryController.vb:
 - DiscoveryController: The battle phase is handled by the DiscoveryController.
 - HandleDiscoveryInput(): Handles input during the discovery phase of the game. It escapes opens the game menu. Clicking 
   the mouse will attack a location.
 - DoAttack(): Attack the location that the mouse is over.
+
   EndingGameController.vb: 
 - EndingGameController: The EndingGameController is responsible for managing the interactions at the end of a game.
 - DrawEndOfGame(): Draw the end of the game screen, shows the win/lose the state.
 - HandleEndOfGameInput(): Handle the input at the end of the game. Any interaction will result in it reading in the 
   highsSwinGame.
+
 GameController.vb: 
 - GameController: The GameController is responsible for controlling the game, managing user input, and displaying the 
   current state of the game.
