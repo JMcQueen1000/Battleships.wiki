@@ -1,9 +1,8 @@
-### Direction.vb
+- Direction.vb
 
-### ISeaGrid.vb
+- ISeaGrid.vb
+- Player.vb
 
-### Player.vb
+- ResultOfAttack.vb
 
-### ResultOfAttack.vb
-
-### SeaFrid.vb
+- SeaFrid.vb
