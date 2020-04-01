@@ -1,8 +1,8 @@
-- Direction.vb
-- ISeaGrid.vb
-- Player.vb
-- ResultOfAttack.vb
-- SeaFrid.vb
+- Direction.vb: Enumeration of orientation of ship (Left/Right).
+- ISeaGrid.vb: Defines the Read Only interface of Grid and allows player to see oppnents grid and what and what hasn't been attacked
+- Player.vb: Checks to see if the ships have all been destroyed/deployed, Sets grid from self and enemy, Sets ship names, records number of shots made by player, Sets players Score, Returns players attack has hit or miss, Alows for random posistions of ships, 
+- ResultOfAttack.vb: Enumeration of players attack.
+- SeaFrid.vb: Gets Sea Grid's Width and height, deployment status of ships, ship name, allows players to move, add and remove ships, Hit functions and tracking of which tiles have been hit/missed
 
 - DeploymentController.vb: Controls the players and what they do when the ships are being setup, this includes when choosing ships and where they are placed on the board, selecting ships. Deploying ships and changing the direction of the ships that are to be added.
 - DiscoveryController.vb: Controls the battle portion of the battleship game. When the user clicks the mouse that location will be attacked. This file also does all of the drawing in the attack portion.
