@@ -24,9 +24,7 @@
 **# List of Other Resources**
 
 **## Animations**
-
 - **splash.txt:** contains the splash and explosion animation for the game.
-
 - **startup.txt:** plays the SwinGame animation at the startup of the game.
 
 **## Bundles**
