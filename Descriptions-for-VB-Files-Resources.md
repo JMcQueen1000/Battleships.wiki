@@ -1,3 +1,4 @@
+# **Source Code Descriptions**
 - **Direction.vb:** Enumeration of orientation of ship (Left/Right).
 - **ISeaGrid.vb:** Defines the Read Only interface of Grid and allows player to see opponents grid and what and what hasn't been attacked
 - **Player.vb:** Checks to see if the ships have all been destroyed/deployed, Sets grid from self and enemy, Sets ship names, records number of shots made by player, Sets players Score, Returns players attack has hit or miss, Allows for random posistions of ships, 
@@ -16,3 +17,33 @@
 - **AIHard.vb:** This class inherits from the AIPlayer class, and is used by the CPU if the hard difficulty option is selected. This class allows the AI to know the direction of a ship when two spots on a ship have been hit, allowing the CPU to easily determine the rest of the target locations. If a ship has been destroyed, and there is still a gap between hits, the AI will know that another ship has been located, and attempt to destroy that one in a similar fashion to the first. This class determines the behaviour for the most difficult of the AI options.
 - **AttackResult.vb:** This class returns the result of an attack; either 'hit' or 'miss.' This class can also determine if a ship is destroyed, and thus will return a text string stating "[ship] has been destroyed."
 - **BattleShipsGame.vb:** This class controls a large amount of functions, and is responsible for the correct flow of the game. The class will make sure there are two players, and will make sure all the ships are placed before a game can properly start. This class allows players to shoot, and also is responsible for switching the turns between players, to simulate how the game operates in real life. This class allows the players to see the enemy player's sea grid, so they can keep track of where they have aimed, and all the hits and misses. Finally, this class can check if ships have been destroyed, and will exit the game when all of one player's ships have been destroyed.
+
+<<ADD REST OF SOURCE CODE DESCRIPTIONS HERE>>
+
+
+**# List of Other Resources**
+
+**## Animations**
+- **splash.txt:** contains the splash and explosion animation for the game.
+- **startup.txt:** plays the SwinGame animation at the startup of the game.
+
+**## Bundles**
+- **FileDialog.txt:** contains bitmaps, images, fonts, and sounds for file dialog throughout the game.
+- **splash.txt:** This loads all of the resourced used by the splash screen
+
+**## Fonts**
+- The following fonts are used throughout the game
+-**arial.ttf**
+-**cour.ttf**
+-**ffaccess.ttf**
+-**maven_pro_regular.ttf**
+
+## **Images**
+-The following images are used throughout the game to display the game to the player.
+-**deploy.jpg**
+-**deploy_button_hl.png**
+-****
+-****
+-****
+-****
+-****
