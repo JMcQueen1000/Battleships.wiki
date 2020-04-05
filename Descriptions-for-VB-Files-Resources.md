@@ -28,58 +28,84 @@
 - **startup.txt:** plays the SwinGame animation at the startup of the game.
 
 **## Bundles**
-
 - **FileDialog.txt:** contains bitmaps, images, fonts, and sounds for file dialog throughout the game.
-
 - **splash.txt:** This loads all of the resourced used by the splash screen
 
 **## Fonts**
-
 - The following fonts are used throughout the game
-
 -**arial.ttf**
-
 -**cour.ttf**
-
 -**ffaccess.ttf**
-
 -**maven_pro_regular.ttf**
 
 ## **Images**
 -The following images are used throughout the game to display the game to the player.
 -**deploy.jpg**
+
 -**deploy_button_hl.png**
+
 -**deploy_dir_button_horiz.png**
+
 -**deploy_dir_button_vert.png**
+
 -**deploy_play_button.png**
+
 -**deploy_randomize_button.png**
+
 -**discover.jpg**
+
 -**explosion.png**
+
 -**fdFile.png**
+
 -**fdFolder.png**
+
 -**FileDialog_Active.png**
+
 -**FileDialog_Background.png**
+
 -**FileDialog_Inactive.png**
+
 -**FileDialog_Scroll.png**
+
 -**FileDialog_ScrollSmall.png**
+
 -**loader_empty.png**
+
 -**loader_full.png**
+
 -**.main_page.jpg**
+
 -**ship_deploy_horiz_1.png**
+
 -**ship_deploy_horiz_2.png**
+
 -**ship_deploy_horiz_3.png**
+
 -**ship_deploy_horiz_4.png**
+
 -**ship_deploy_horiz_5.png**
+
 -**ship_deploy_vert_1.png**
+
 -**ship_deploy_vert_2.png**
+
 -**ship_deploy_vert_3.png**
+
 -**ship_deploy_vert_4.png**
+
 -**ship_deploy_vert_5.png**
+
 -**splash.png**
+
 -**SplashBack.png**
+
 -**Swinburne.jpg**
+
 -**SwinGameAni.jpg**
+
 -**SwinGameAni.png**
+
 
 ## **Panels**
 -**FileDialog.txt:** Loads bitmaps for the panels in the game.
@@ -87,13 +113,21 @@
 ## **Sounds**
 -The following is a list of sounds found in the game
 -**error.wav**
+
 -**hit.wav**
+
 -**horrordrone.mp3**
+
 -**lose.wav**
+
 -**sink.wav**
+
 -**SwinGameStart.ogg**
+
 -**SwinGameStart.wav**
+
 -**watershot.wav**
+
 -**winner.wav**
 
 ## **Miscellaneous Files**
