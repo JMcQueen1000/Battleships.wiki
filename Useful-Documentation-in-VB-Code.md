@@ -88,3 +88,50 @@
 - AddDeployedPlayer(): AddDeployedPlayer adds both players and will make sure that the AI player deploys all ships.
 - CompleteDeployment(): Assigns each player the other's grid as the enemy grid. This allows each player to examine the details visable on the other's sea grid.
 - Shoot(): Shoot will swap between players and check if a player has been killed. It also allows the current player to hit on the enemygrid. Parameter 'row' is the row fired upon. Parameter 'col' is the column fired upon. Returns the result of the attack.
+
+**Direction.vb:**
+- LeftRight: If the ship is oriented left/right
+- UpDown: If the ship is oriented Up/Down
+
+**ResultOfAttack.vb:**
+- Hit: The player hit something
+- Miss: The player missed
+- Destroyed: The player destroyed a ship
+- ShotAlready: That location was already shot.
+- GameOver: The player killed all of the opponents ships
+
+**ISeaGrid.vb:**
+- Changed: Indicator to tell if the map has changed 
+- Item(): Provides access to the given row/column
+- HitTile(): Marks the tile as shot
+
+**Player.vb:**
+- Game(): Returns wheather the player is in a game
+- Enemy(): Sets enemy's grid/position of ships
+- EnemyGrid(): Defining the enemy's grid
+- AllyGrid(): Defining Ally grid
+- ReadyToDeploy(): Boolean of if all ships are placed
+- IsDestroyed(): Runs checks if all ships are destoryed
+- Ship(): returns the ships name
+- Shots(): returns the number of shots that have been fired
+- Hits(): returns the number of shots that have been hit
+- Misses(): returns the number of shots that have been missed
+- Score(): returns the score
+- GetShipEnumerator()/GetEnumerator(): Makes it possible to enumerate over the ships the player has
+- Attck(): Allows player to shoot
+- Shoot(): Chooses location of attack
+- RandomizeDeployment(): Randomizes the ships deployment
+
+**SeaGrid.vb:**
+- Changed: notifys the grid needs to be redrawn as a change has been made
+- Width(): width of the grid
+- Height(): Height of the grid
+- ShipsKilled() the number of ships killed
+- Item(): Shows the tiles view
+- AllDeployed(): Boolean of if all ships are deployed
+- Sub New: fills game board with empty tiles
+- MoveShip(): allows the ships to be placed on the grid
+- AddShip(): Add ship to sea grid and returns error if cant
+- HitTile(): Returns wheather an attack is a hit or miss
+
+
