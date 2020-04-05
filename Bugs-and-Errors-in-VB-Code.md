@@ -1,23 +1,23 @@
-DeploymentController.vb: 
+**DeploymentController.vb: **
 - Commented out code: Lines 118-119, 122-123, 133-135, 138-139, 146-147
 
-GameController.vb:
+**GameController.vb:**
 - Commented out code: Lines 84 and 96
 
-AIPlayer.vb:
+**AIPlayer.vb:**
 - No apparent errors or bugs. 
 
-AIOptions.vb:
+**AIOptions.vb:**
 - No apparent errors or bugs. 
 
-AIMedium.vb:
+**AIMedium.vb:**
 - No apparent errors or bugs. 
 
-AIHard.vb:
+**AIHard.vb:**
 - No apparent errors or bugs. 
 
-AttackResult.vb:
+**AttackResult.vb:**
 - No apparent errors or bugs. 
 
-BattleShipsGame.vb:
+**BattleShipsGame.vb:**
 - No apparent errors or bugs. 
