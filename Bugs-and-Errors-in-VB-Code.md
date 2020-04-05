@@ -21,3 +21,19 @@
 
 **BattleShipsGame.vb:**
 - No apparent errors or bugs. 
+
+**Direction.vb:**
+- No apparent errors or bugs. 
+
+**ResultOfAttack.vb:**
+- No apparent errors or bugs. 
+
+**ISeaGrid.vb:**
+- No apparent errors or bugs. 
+
+**Player.vb:**
+- No apparent errors or bugs. 
+
+**SeaGrid.vb:**
+- No apparent errors or bugs. 
+
