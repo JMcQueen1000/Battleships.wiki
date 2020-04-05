@@ -18,24 +18,33 @@
 - **AttackResult.vb:** This class returns the result of an attack; either 'hit' or 'miss.' This class can also determine if a ship is destroyed, and thus will return a text string stating "[ship] has been destroyed."
 - **BattleShipsGame.vb:** This class controls a large amount of functions, and is responsible for the correct flow of the game. The class will make sure there are two players, and will make sure all the ships are placed before a game can properly start. This class allows players to shoot, and also is responsible for switching the turns between players, to simulate how the game operates in real life. This class allows the players to see the enemy player's sea grid, so they can keep track of where they have aimed, and all the hits and misses. Finally, this class can check if ships have been destroyed, and will exit the game when all of one player's ships have been destroyed.
 
-<<ADD REST OF SOURCE CODE DESCRIPTIONS HERE>>
+<ADD REST OF SOURCE CODE DESCRIPTIONS HERE>
 
 
 **# List of Other Resources**
 
 **## Animations**
+
 - **splash.txt:** contains the splash and explosion animation for the game.
+
 - **startup.txt:** plays the SwinGame animation at the startup of the game.
 
 **## Bundles**
+
 - **FileDialog.txt:** contains bitmaps, images, fonts, and sounds for file dialog throughout the game.
+
 - **splash.txt:** This loads all of the resourced used by the splash screen
 
 **## Fonts**
+
 - The following fonts are used throughout the game
+
 -**arial.ttf**
+
 -**cour.ttf**
+
 -**ffaccess.ttf**
+
 -**maven_pro_regular.ttf**
 
 ## **Images**
