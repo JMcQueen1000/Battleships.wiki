@@ -27,3 +27,64 @@
 - GameFont(ByVal font As String): Gets a Font Loaded in the Resources. Parameter "font" receives Name of Font. It returns the Font Loaded with this Name.
 - GameImage(ByVal image As String): Gets an Image loaded in the Resources. Parameter "image" receives Name of image. It returns the image loaded with this name.
 - GameSound(ByVal sound As String): Gets a sound loaded in the Resources. Parameter "sound" receives Name of sound. It returns the sound with this name.
+
+**AIPlayer.vb:**
+-Public Property Row() As Integer: Returns the row of the shot.
+-Public Property Column() As Integer: Returns the column of the shot.
+-Public Sub New(): sets the last hit made to the local variables.
+-Public Shared Operator =( As Boolean: Checks if two locations are equal. Parameter this is location 1. Parameter 'other' is location 2. Returns true if both locations are in the same spot.
+-Public Shared Operator <>() As Boolean: Checks if two locations are not equal. Parameter this is location 1. Parameter 'other' is location 2. Returns true if both locations are not at the same spot.
+-GenerateCoords(): Generates a valid row. Parameter 'row' outputs the row for the next shot. Parameter 'column; outputs the column for the next shot.
+-ProcessShot(): The last shot had the following result. Child classes can use this to prepare for then next shot. Parameter 'result' is the result of the next shot. Parameter 'row' is the row shot. Parameter 'col' is the column shot.
+-Attack() As AttackResult: The AI takes its attacks until its go is over. Returns the result of the last attack.
+-Delay(): Wait a short period to simulate the think time.
+
+**AIOptions.vb:**
+-Easy: Easy, total random shooting
+-Medium: Medium, marks squares around hits
+Hard: As medium, but removes shots once it misses
+
+**AIMediumPlayer.vb:**
+-GenerateCoords(): GenerateCoordinates should generate random shootin coordinates. Only when it has not found a ship, or has destroyed a ship and needs new shooting coordinates. Parameter 'row' is the generated row. Parameter 'col' is the generated column.
+-TargetCoords(): TargetCoords is used when a ship has been hit and it will try and destroy this ship. Parameter 'row' is the row generated around the hit tile. Parameter 'column' is the column generated around the hit tile.
+-SearchCoords(): SearchCoords will randomly generate shots within the grid as long as its not hit that tile already. Parameter 'row' is the generated row. Parameter 'col' is the generated column.
+-ProcessShot(): ProcessShot will be called upon when a ship is found. It will create a stack with targets it will try to hit. These targets will be around the tile that has been hit. Parameter 'row' is the row it needs to process. Parameter 'col' is the column it needs to process. Parameter 'result' is the result of the last shot.
+-AddTarget(): AddTarget will add the targets it will shoot onto a stack. Parameter 'row' is the row of the targets location. Parameter 'column' is the column of the targets location.
+
+**AIHardPlayer.vb:**
+-Class Target: Target allows the AI to know more things, for example the source of a shot target.
+-ShotAt(): The target shot at. Returns the target shot at.
+-Source(): The source that added this location as a target. Returns the source.
+-SameRow(): If source shot and shootat shot are on the same row then give the boolean true.
+-SameColumn(): If source shot and shootat shot are on the same column then give the boolean true.
+-Enum AIStates: Private enumerator for AI states. Currently there are two states, the AI searching for a ship, or if it has found a ship it will target the same ship.
+-Searching: The AI is searching for its next target.
+-TargetingShip: The AI is trying to target a ship.
+-HittingShip: The AI is locked onto a ship.
+-GenerateCoords(): GenerateCoords will call upon the right methods to generate the appropriate shooting coordinates. Parameter 'row' is the row that will be shot at. Parameter 'col' is the column that will be shot at.
+-TargetCoords(): TargetCoords is used when a ship has been hit and it will try and destroy this ship. Parameter 'row' is the row generated around the hit tile. Parameter 'col' is the column generated around the hit tile.
+-SearchCoords(): SearchCoords will randomly generate shots within the grid as long as its not hit that tile already. Parameter 'row' is the generated row. Parameter 'col' is the generated column.
+-ProcessShot(): ProcessShot is able to process each shot that is made and call the right methods belonging to that shot. For example, if its a miss = do nothing, if its a hit = process that hit location. Parameter 'row' is the row that was shot at. Parameter 'col' is the column that was shot at. Parameter 'result' is the result from the last hit.
+-ProcessDestroy(): ProcessDetroy is able to process the destroyed ships targets and remove _LastHit targets. It will also call RemoveShotsAround to remove targets that it was going to shoot at. Parameter 'row' is the row that was shot at and destroyed. Parameter 'col' is the column that was shot at and destroyed. Parameter 'ship' is the ship that was shot at.
+-RemoveShotsAround(): RemoveShotsAround will remove targets that belong to the destroyed ship by checking if the source of the targets belong to the destroyed ship. If they don't put them on a new stack. Then clear the targets stack and move all the targets that still need to be shot at back onto the targets stack.
+-ProcessHit(): ProcessHit gets the last hit location coordinates and will ask AddTarget to create targets around that location by calling the method four times each time with a new location around the last hit location. It will then set the state of the AI and if it's not Searching or targetingShip then start ReOrderTargets.
+-ReOrderTargets(): ReOrderTargets will optimise the targeting by re-orderin the stack that the targets are in by putting the most important targets at the top they are the ones that will be shot at first.
+-MoveToTopOfStack(): MoveToTopOfStack will re-order the stack by checkin the coordinates of each target if they have the right column or row values it will be moved to the _Match stack else put it on the _NoMatch stack. Then move all the targets from the _NoMatch stack back on the _Targets stack, these will be at the bottom making them less important. The move all the targets from the _Match stack on the _Targets stack, these will be on the top and will there for be shot at first. Parameter 'row' is the row of the optimisation. Parameter 'col' is the column of the optimisation.
+-AddTarget(): AddTarget will add the targets it will shoot onto a stack. Parameter 'row' is the row of the targets location. Parameter 'col' is the column of the targets location.
+
+**AttackResult.vb:**
+-Value(): The result of the attack.
+-Ship(): The ship, if any, involved in this result.
+-Text(): A textual description of the result.
+-Row(): The row where the attack occurred.
+-Column(): The column where the attack occurred.
+-New(): Set the value to the PossibleAttack value.
+-ToString(): Displays the textual information about the attack and returns it.
+
+**BattleShipsGame.vb:**
+- AttackCompletedHandler: The attack delegate type is used to send notifications of the end of an attack by a player or the AI. Parameter 'sender' is the game sending the notification. Parameter 'result' is the result of the attack.
+-AttackCompleted Event: The AttackCompleted event is raised when an attack has completed. This is used by the UI to play sound effects.
+-Player(): The current Player. This value will switch between the two players as they have their attacks.
+-AddDeployedPlayer(): AddDeployedPlayer adds both players and will make sure that the AI player deploys all ships.
+-CompleteDeployment(): Assigns each player the other's grid as the enemy grid. This allows each player to examine the details visable on the other's sea grid.
+-Shoot(): Shoot will swap between players and check if a player has been killed. It also allows the current player to hit on the enemygrid. Parameter 'row' is the row fired upon. Parameter 'col' is the column fired upon. Returns the result of the attack.
