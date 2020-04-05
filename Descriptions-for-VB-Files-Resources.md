@@ -21,17 +21,17 @@
 <ADD REST OF SOURCE CODE DESCRIPTIONS HERE>
 
 
-**# List of Other Resources**
+# **List of Other Resources**
 
-**## Animations**
+## **Animations**
 - **splash.txt:** contains the splash and explosion animation for the game.
 - **startup.txt:** plays the SwinGame animation at the startup of the game.
 
-**## Bundles**
+## **Bundles**
 - **FileDialog.txt:** contains bitmaps, images, fonts, and sounds for file dialog throughout the game.
 - **splash.txt:** This loads all of the resourced used by the splash screen
 
-**## Fonts**
+## **Fonts**
 - The following fonts are used throughout the game
 -**arial.ttf**
 -**cour.ttf**
