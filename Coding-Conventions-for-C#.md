@@ -43,15 +43,21 @@ Good layout uses formatting to emphasise the structure of your code and to make 
 - Use the concise syntax when you initialise arrays on the declaration line.
 
 `// Preferred syntax.`
+
 `string[] vowels1 = { "a", "e", "i", "o", "u" };`
 
 `// If you use explicit instantiation, you can use var.`
+
 `var vowels2 = new string[] { "a", "e", "i", "o", "u" };`
 
 `// If you specify an array size, you must initialize the elements one at a time.`
+
 `var vowels3 = new string[5];`
+
 `vowels3[0] = "a";`
+
 `vowels3[1] = "e";`
+
 `// And so on.`
 
 **Delegates:**
