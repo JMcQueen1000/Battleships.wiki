@@ -123,7 +123,7 @@
 - RandomizeDeployment(): Randomizes the ships deployment
 
 **SeaGrid.vb:**
-- Changed: notifys the grid needs to be redrawn as a change has been made
+- Changed: notifies the grid needs to be redrawn as a change has been made
 - Width(): width of the grid
 - Height(): Height of the grid
 - ShipsKilled() the number of ships killed
@@ -132,6 +132,8 @@
 - Sub New: fills game board with empty tiles
 - MoveShip(): allows the ships to be placed on the grid
 - AddShip(): Add ship to sea grid and returns error if cant
-- HitTile(): Returns wheather an attack is a hit or miss
+- HitTile(): Returns whether an attack is a hit or miss
 
+**SeaGridAdapter.vb:**
+- 
 
