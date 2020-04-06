@@ -143,6 +143,36 @@
 - Height(): height of each tile
 - HitTile(): inputs row and column to check if there is a hit
 
+**Ship.vb:**
+- Name(): Type of ship (none -> AircraftCarrier) and if it gets AircraftCarrier, it returns Aircraft Carrier otherwise just returns the enum name using .ToString()
+- Size(): returns size corresponding to type of ship
+- Hits(): returns how many hits that ship has taken, sinking said ship once that equals the size of said ship
+- Row(): row location of the ship
+- Column(): column location of the ship
+- Direction(): direction of the ship
+- AddTile(): adds a ship tile
+- Remove(): clears a tile back to sea tile
+- IsDeployed(): if the ship is deployed (more than 0 tiles)
+- IsDestroyed(): if the ship is destroyed (Hits = Size)
+- Deployed(): records where and what direction the ship is deployed
+ 
+**ShipName.vb:**
+- None: size of 0
+- Tug: size of 1
+- Submarine: size of 2
+- Destroyer: size of 3
+- BattleShip: size of 4
+- AircraftCarrier: size of 5
+
+**Tile.vb:**
+- Shot(): read/write parameter for if the tile has been shot
+- Row(): row of tile in grid
+- Column(): column of tile in grid
+- Ship(): either returns if there is a ship on that tile or can place a ship in that tile
+- ClearShip(): removes a ship from the tile
+- View(): tells grid what the tile is (if its been shot, whether there is a ship, etc.)
+- Shoot(): allows a tile to be shot unless it already has been
+
 **TileView.vb:**
 - Sea: the spot shows sea on the grid, or might hide a ship if seen via sea adaptor
 - Miss: indicates the spot has been hit but didn't hit a ship
