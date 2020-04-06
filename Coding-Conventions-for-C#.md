@@ -40,9 +40,18 @@ Good layout uses formatting to emphasise the structure of your code and to make 
 - In general, use int rather than unsigned types. The use of int is common throughout C#, and it is easier to interact with other libraries when you use int.
 
 **Arrays:**
-- Use the concise syntax when you initialize arrays on the declaration line.
+- Use the concise syntax when you initialise arrays on the declaration line.
 `// Preferred syntax.
-string[] vowels1 = { "a", "e", "i", "o", "u" };`
+string[] vowels1 = { "a", "e", "i", "o", "u" };
+
+// If you use explicit instantiation, you can use var.
+var vowels2 = new string[] { "a", "e", "i", "o", "u" };
+
+// If you specify an array size, you must initialize the elements one at a time.
+var vowels3 = new string[5];
+vowels3[0] = "a";
+vowels3[1] = "e";
+// And so on.`
 
 **Delegates:**
 - Use the concise syntax to create instances of a delegate type.
