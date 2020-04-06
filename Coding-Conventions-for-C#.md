@@ -1,4 +1,4 @@
-# Coding Conventions Description:
+### Coding Conventions Description:
 
 Coding conventions are used by companies all over the world to keep uniformity and order throughout programs. This has a number of benefits for programmers as it:
 
