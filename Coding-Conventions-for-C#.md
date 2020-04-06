@@ -29,13 +29,30 @@ Good layout uses formatting to emphasise the structure of your code and to make 
 
 ### Language Guidelines:
 
-*Strings:*
-Use the '+' operator to concatenate 2 strings
+**Strings:**
+- Use the '+' operator to concatenate 2 strings
 
-*Implicitly Typed Local Variables:*
-Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
+**Implicitly Typed Local Variables:**
+- Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
+- When the variable type is not obvious on the right side, use an explicit type
 
+**Unsigned Data Type:**
+- In general, use int rather than unsigned types. The use of int is common throughout C#, and it is easier to interact with other libraries when you use int.
 
+**Arrays:**
+- Use the concise syntax when you initialize arrays on the declaration line.
+`// Preferred syntax.
+string[] vowels1 = { "a", "e", "i", "o", "u" };`
+
+**Delegates:**
+- Use the concise syntax to create instances of a delegate type.
+
+**&& and || Operators:**
+- Use && instead of & and || instead of | when you perform comparisons. This is to avoid exceptions and increase performance by skipping unnecessary comparisons.
+
+**New Operator:**
+- Use the concise form of object instantiation, with implicit typing.
+- `var instance1 = new ExampleClass();` is equivalent to `ExampleClass instance2 = new ExampleClass();`.
 
 
 Source for said coding practices: [C# Coding Conventions - C#](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
