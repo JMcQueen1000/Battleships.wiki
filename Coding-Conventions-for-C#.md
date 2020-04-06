@@ -42,7 +42,7 @@ Good layout uses formatting to emphasise the structure of your code and to make 
 **Arrays:**
 - Use the concise syntax when you initialise arrays on the declaration line.
 
-`// Preferred syntax.
+`// Preferred syntax.\n
 string[] vowels1 = { "a", "e", "i", "o", "u" };`
 
 `// If you use explicit instantiation, you can use var.`
