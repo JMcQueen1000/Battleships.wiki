@@ -106,7 +106,7 @@
 - HitTile(): Marks the tile as shot
 
 **Player.vb:**
-- Game(): Returns wheather the player is in a game
+- Game(): Returns whether the player is in a game
 - Enemy(): Sets enemy's grid/position of ships
 - EnemyGrid(): Defining the enemy's grid
 - AllyGrid(): Defining Ally grid
@@ -135,5 +135,16 @@
 - HitTile(): Returns whether an attack is a hit or miss
 
 **SeaGridAdapter.vb:**
-- 
+- grid: new grid that needs to be adapted
+- MyGrid_Changed: when a change is made, it notifies the grid to redraw
+- Item(): makes the view of the grid all water while keeping info on where the ships are by going through the whole grid using x and y
+- Changed(): returns if the grids been changed or not
+- Width(): width of each tile
+- Height(): height of each tile
+- HitTile(): inputs row and column to check if there is a hit
 
+**TileView.vb:**
+- Sea: the spot shows sea on the grid, or might hide a ship if seen via sea adaptor
+- Miss: indicates the spot has been hit but didn't hit a ship
+- Ship: displays a ship
+- Hit: indicates the spot has been hit and a ship was there
