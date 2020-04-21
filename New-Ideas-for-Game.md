@@ -13,3 +13,4 @@ Ideas
 - Highlight the main menu buttons when you hover over them
 - Add background game music that actually works
 - Add extra sound effects
+- Have option of adding more than 3 letters to the high scores section
