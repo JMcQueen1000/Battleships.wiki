@@ -4,5 +4,6 @@ Bugs:
 
 Errors:
 - Pictures do not load during setting up phase of playing (John)
+- Cannot press play unless using default setup of ships
 - Play button also has play text over it (Thomas)
 - Cannot exit game to main menu after starting game (Week 7)
