@@ -14,3 +14,4 @@ Ideas
 - Add background game music that actually works
 - Add extra sound effects
 - Have option of adding more than 3 letters to the high scores section
+- Adding a proper Easy AI option/class
