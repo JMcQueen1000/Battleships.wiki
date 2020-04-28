@@ -7,7 +7,7 @@ Ideas
 - Player vs player locally
 - Ability to save a game and come back to it later
 - Ability to end a game whenever the player chooses
-- Different Ship Colours
+- Different Ship Colours (Thomas)
 - Pop Ups when a hit happens
 - A proper game over screen if you lose, and a proper winning screen if you win.
 - Highlight the main menu buttons when you hover over them
